@@ -34,7 +34,7 @@ _After any other changes:_
     `sdkconfig` so ESP timers can run callbacks from ISR context
 
 [^1]: I use an SX1276. If CC1101/SX1262: Feel free to use the old code (Not checked/garanted)
-[^2]: I use Visual Studio Code Insider
+[^2]: I use JetBrain CLion
 [^3]: Decoding can be verbose (RSSI, Timing, ...)
 
 #### **License**
