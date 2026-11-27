@@ -28,6 +28,7 @@
 #include <TickerUsESP32.h>
 #include <esp_task_wdt.h>
 // #include <SPIeX.h>
+#include "soc/gpio_struct.h"
 #endif
 
 namespace Radio {
@@ -53,7 +54,8 @@ namespace Radio {
 
     void IRAM_ATTR spi_select() {
         portENTER_CRITICAL(&spiMux);
-        NSS_LOW; //GPIO.out_w1tc = (1 << RADIO_NSS);
+        NSS_LOW; //
+        GPIO.out_w1tc = (1 << RADIO_NSS);
     }
 
     void IRAM_ATTR spi_deselect() {
